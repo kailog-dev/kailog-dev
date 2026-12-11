@@ -1,4 +1,4 @@
-### Hi, I'm Kai Shin (`@kailog-dev`)
+### Hi, I'm Kai (`@kailog-dev`)
 
 Independent builder working on **onchain market integrity, DeFi infrastructure, and autonomous AI agents**.
 Focused on verifiable real-time systems, cross-chain automation, and agent-native APIs.
